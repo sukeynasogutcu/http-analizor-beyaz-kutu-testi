@@ -1,0 +1,153 @@
+$ python -m pytest tests --cov=kaynak --cov-branch --cov-report=html:C:\Users\sukey\http_analizor2\raporlar\coverage\html --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_tum.json --cov-report=term-missing --junitxml=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\junit_tum_testler.xml
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 122 items
+
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B1] PASSED              [  0%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B2] PASSED              [  1%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B3] PASSED              [  2%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B4] PASSED              [  3%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B5] PASSED              [  4%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B6] PASSED              [  4%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B7] PASSED              [  5%]
+tests/test_branch.py::test_guvenlik_motoru[TC-MO-B8] PASSED              [  6%]
+tests/test_branch.py::test_risk_analizci[TC-RA-B1] PASSED                [  7%]
+tests/test_branch.py::test_risk_analizci[TC-RA-B2] PASSED                [  8%]
+tests/test_branch.py::test_risk_analizci[TC-RA-B3] PASSED                [  9%]
+tests/test_branch.py::test_normallestirici[TC-NO-B1] PASSED              [  9%]
+tests/test_branch.py::test_normallestirici[TC-NO-B2] PASSED              [ 10%]
+tests/test_branch.py::test_normallestirici[TC-NO-B3] PASSED              [ 11%]
+tests/test_branch.py::test_sql_tespit[TC-SQ-B1] PASSED                   [ 12%]
+tests/test_branch.py::test_sql_tespit[TC-SQ-B2] PASSED                   [ 13%]
+tests/test_diger_moduller.py::test_tum_metin_birlesimi PASSED            [ 13%]
+tests/test_diger_moduller.py::test_tum_metin_bos_parcalar_atlanir PASSED [ 14%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-1] PASSED     [ 15%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-2] PASSED     [ 16%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-3] PASSED     [ 17%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-4] PASSED     [ 18%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-5] PASSED     [ 18%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-6] PASSED     [ 19%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-7] PASSED     [ 20%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-8] PASSED     [ 21%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-9] PASSED     [ 22%]
+tests/test_diger_moduller.py::test_istek_dogrulayici[TC-DO-10] PASSED    [ 22%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-1] PASSED            [ 23%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-2] PASSED            [ 24%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-3] PASSED            [ 25%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-4] PASSED            [ 26%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-5] PASSED            [ 27%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-6] PASSED            [ 27%]
+tests/test_diger_moduller.py::test_xss_tespit[TC-XS-7] PASSED            [ 28%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-1] PASSED  [ 29%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-2] PASSED  [ 30%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-3] PASSED  [ 31%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-4] PASSED  [ 31%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-5] PASSED  [ 32%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-6] PASSED  [ 33%]
+tests/test_diger_moduller.py::test_dizin_gezinme_tespit[TC-DG-7] PASSED  [ 34%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-1] PASSED          [ 35%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-2] PASSED          [ 36%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-3] PASSED          [ 36%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-4] PASSED          [ 37%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-5] PASSED          [ 38%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-6] PASSED          [ 39%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-7] PASSED          [ 40%]
+tests/test_diger_moduller.py::test_komut_tespit[TC-KO-8] PASSED          [ 40%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P1] PASSED                [ 41%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P2] PASSED                [ 42%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P3] PASSED                [ 43%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P4] PASSED                [ 44%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P5] PASSED                [ 45%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P6] PASSED                [ 45%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P7] PASSED                [ 46%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P8] PASSED                [ 47%]
+tests/test_path.py::test_risk_analizci[TC-RA-P1] PASSED                  [ 48%]
+tests/test_path.py::test_risk_analizci[TC-RA-P2] PASSED                  [ 49%]
+tests/test_path.py::test_risk_analizci[TC-RA-P3] PASSED                  [ 50%]
+tests/test_path.py::test_risk_analizci[TC-RA-P4] PASSED                  [ 50%]
+tests/test_path.py::test_risk_analizci[TC-RA-P5] PASSED                  [ 51%]
+tests/test_path.py::test_risk_analizci[TC-RA-P6] PASSED                  [ 52%]
+tests/test_path.py::test_risk_analizci[TC-RA-P7] PASSED                  [ 53%]
+tests/test_path.py::test_risk_analizci[TC-RA-P8] PASSED                  [ 54%]
+tests/test_path.py::test_risk_analizci[TC-RA-P9] PASSED                  [ 54%]
+tests/test_path.py::test_normallestirici[TC-NO-P1] PASSED                [ 55%]
+tests/test_path.py::test_normallestirici[TC-NO-P2] PASSED                [ 56%]
+tests/test_path.py::test_normallestirici[TC-NO-P3] PASSED                [ 57%]
+tests/test_path.py::test_normallestirici[TC-NO-P4] PASSED                [ 58%]
+tests/test_path.py::test_normallestirici[TC-NO-P5] PASSED                [ 59%]
+tests/test_path.py::test_normallestirici[TC-NO-P6] PASSED                [ 59%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P1] PASSED                     [ 60%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P2] PASSED                     [ 61%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P3] PASSED                     [ 62%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P4] PASSED                     [ 63%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P5] PASSED                     [ 63%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P6] PASSED                     [ 64%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P7] PASSED                     [ 65%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P8] PASSED                     [ 66%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P9] PASSED                     [ 67%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P10] PASSED                    [ 68%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P11] PASSED                    [ 68%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P12] PASSED                    [ 69%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P13] PASSED                    [ 70%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P14] PASSED                    [ 71%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P15] PASSED                    [ 72%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P16] PASSED                    [ 72%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P17] PASSED                    [ 73%]
+tests/test_sinir_degerleri.py::test_motor_sinir[TC-MO-D1] PASSED         [ 74%]
+tests/test_sinir_degerleri.py::test_motor_sinir[TC-MO-D2] PASSED         [ 75%]
+tests/test_sinir_degerleri.py::test_motor_sinir[TC-MO-D3] PASSED         [ 76%]
+tests/test_sinir_degerleri.py::test_risk_sinir[TC-RA-D1] PASSED          [ 77%]
+tests/test_sinir_degerleri.py::test_risk_sinir[TC-RA-D2] PASSED          [ 77%]
+tests/test_sinir_degerleri.py::test_risk_sinir[TC-RA-D3] PASSED          [ 78%]
+tests/test_sinir_degerleri.py::test_risk_sinir[TC-RA-D4] PASSED          [ 79%]
+tests/test_sinir_degerleri.py::test_risk_sinir[TC-RA-D5] PASSED          [ 80%]
+tests/test_sinir_degerleri.py::test_normallestirici_sinir[TC-NO-D1] PASSED [ 81%]
+tests/test_sinir_degerleri.py::test_normallestirici_sinir[TC-NO-D2] PASSED [ 81%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D1] PASSED           [ 82%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D2] PASSED           [ 83%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D3] PASSED           [ 84%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D4] PASSED           [ 85%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D5] PASSED           [ 86%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D6] PASSED           [ 86%]
+tests/test_sinir_degerleri.py::test_sql_sinir[TC-SQ-D7] PASSED           [ 87%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S1] PASSED           [ 88%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S2] PASSED           [ 89%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S3] PASSED           [ 90%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S4] PASSED           [ 90%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S5] PASSED           [ 91%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S6] PASSED           [ 92%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S7] PASSED           [ 93%]
+tests/test_statement.py::test_guvenlik_motoru[TC-MO-S8] PASSED           [ 94%]
+tests/test_statement.py::test_risk_analizci[TC-RA-S1] PASSED             [ 95%]
+tests/test_statement.py::test_risk_analizci[TC-RA-S2] PASSED             [ 95%]
+tests/test_statement.py::test_normallestirici[TC-NO-S1] PASSED           [ 96%]
+tests/test_statement.py::test_normallestirici[TC-NO-S2] PASSED           [ 97%]
+tests/test_statement.py::test_normallestirici[TC-NO-S3] PASSED           [ 98%]
+tests/test_statement.py::test_sql_tespit[TC-SQ-S1] PASSED                [ 99%]
+tests/test_statement.py::test_sql_tespit[TC-SQ-S2] PASSED                [100%]
+
+- generated xml file: C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\junit_tum_testler.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.0-final-0 _______________
+
+Name                              Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------
+kaynak\__init__.py                    0      0      0      0   100%
+kaynak\dizin_gezinme_tespit.py        9      0      6      0   100%
+kaynak\guvenlik_motoru.py            28      0     14      0   100%
+kaynak\istek_dogrulayici.py          15      0     10      0   100%
+kaynak\istek_modeli.py               10      0      0      0   100%
+kaynak\istek_normallestirici.py      17      0      8      0   100%
+kaynak\komut_tespit.py               10      0      6      0   100%
+kaynak\risk_analizci.py              13      0      8      0   100%
+kaynak\sql_tespit.py                 10      0      6      0   100%
+kaynak\xss_tespit.py                  9      0      6      0   100%
+-----------------------------------------------------------------------------
+TOTAL                               121      0     64      0   100%
+Coverage HTML written to dir C:\Users\sukey\http_analizor2\raporlar\coverage\html
+Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_tum.json
+============================= 122 passed in 1.10s =============================

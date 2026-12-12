@@ -1,0 +1,32 @@
+digraph CFG {
+  graph [fontname="DejaVu Sans", fontsize=13, labelloc=t, label="sql_enjeksiyonu_tespit()  -  sql_tespit.py", nodesep=0.35, ranksep=0.32, dpi=200];
+  node [fontname="DejaVu Sans Mono", fontsize=10, margin="0.10,0.04"];
+  edge [fontname="DejaVu Sans", fontsize=10, arrowsize=0.7];
+  "G" [label="Giriş", shape=oval, style=filled, fillcolor="#1f2937", fontcolor=white];
+  "24" [label="24: not metin ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "25" [label="25: return []", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "26" [label="26: bulunanlar = []", shape=box, style="rounded,filled", fillcolor="#e0f2fe", color="#0369a1"];
+  "27" [label="27: for ad, oruntu in
+SQL_KURALLARI
+(sıradaki kural ?)", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "28" [label="28: oruntu.search
+(metin) ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "29" [label="29: bulunanlar
+.append(ad)", shape=box, style="rounded,filled", fillcolor="#e0f2fe", color="#0369a1"];
+  "30" [label="30: return bulunanlar", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "C" [label="Çıkış", shape=oval, style=filled, fillcolor="#1f2937", fontcolor=white];
+  "G" -> "24" [];
+  "24" -> "25" [label=" T", fontcolor="#15803d"];
+  "24" -> "26" [label=" F", fontcolor="#b91c1c"];
+  "25" -> "C" [];
+  "26" -> "27" [];
+  "27" -> "28" [label=" T", fontcolor="#15803d"];
+  "27" -> "30" [label=" F", fontcolor="#b91c1c"];
+  "28" -> "29" [label=" T", fontcolor="#15803d"];
+  "28" -> "27" [label=" F", fontcolor="#b91c1c"];
+  "29" -> "27" [];
+  "30" -> "C" [];
+  not [shape=note, fontsize=9, style=filled, fillcolor="#f3f4f6", label="Döngü 4 kez döner (4 kural).
+Her turda 28. satır T/F -> 2^4 = 16 yol
++ boş girdi yolu = 17 uygulanabilir yol."];
+}

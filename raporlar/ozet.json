@@ -1,0 +1,1929 @@
+{
+ "takimlar": {
+  "statement": {
+   "fonksiyonlar": {
+    "MO": {
+     "ifade": [
+      18,
+      18
+     ],
+     "dal": [
+      14,
+      14
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      8,
+      8
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "kapsanmayan_yollar": [],
+     "pytest": "8 passed, 7 deselected in 0.33s",
+     "test_sayisi": 8,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 100.0
+    },
+    "RA": {
+     "ifade": [
+      12,
+      12
+     ],
+     "dal": [
+      5,
+      8
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [
+      [
+       28,
+       31
+      ],
+      [
+       31,
+       33
+      ],
+      [
+       33,
+       35
+      ]
+     ],
+     "yol": [
+      2,
+      9
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P9"
+     ],
+     "kapsanmayan_yollar": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "pytest": "2 passed, 13 deselected in 0.29s",
+     "test_sayisi": 2,
+     "ifade_%": 100.0,
+     "dal_%": 62.5,
+     "yol_%": 22.2
+    },
+    "NO": {
+     "ifade": [
+      14,
+      14
+     ],
+     "dal": [
+      8,
+      8
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      3,
+      6
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P6"
+     ],
+     "kapsanmayan_yollar": [
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "pytest": "3 passed, 12 deselected in 0.29s",
+     "test_sayisi": 3,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 50.0
+    },
+    "SQ": {
+     "ifade": [
+      7,
+      7
+     ],
+     "dal": [
+      6,
+      6
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      2,
+      17
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P10"
+     ],
+     "kapsanmayan_yollar": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17"
+     ],
+     "pytest": "2 passed, 13 deselected in 0.27s",
+     "test_sayisi": 2,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 11.8
+    }
+   },
+   "pytest": "15 passed in 0.22s"
+  },
+  "branch": {
+   "fonksiyonlar": {
+    "MO": {
+     "ifade": [
+      18,
+      18
+     ],
+     "dal": [
+      14,
+      14
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      8,
+      8
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "kapsanmayan_yollar": [],
+     "pytest": "8 passed, 8 deselected in 0.26s",
+     "test_sayisi": 8,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 100.0
+    },
+    "RA": {
+     "ifade": [
+      12,
+      12
+     ],
+     "dal": [
+      8,
+      8
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      3,
+      9
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P9"
+     ],
+     "kapsanmayan_yollar": [
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "pytest": "3 passed, 13 deselected in 0.26s",
+     "test_sayisi": 3,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 33.3
+    },
+    "NO": {
+     "ifade": [
+      14,
+      14
+     ],
+     "dal": [
+      8,
+      8
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      3,
+      6
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P6"
+     ],
+     "kapsanmayan_yollar": [
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "pytest": "3 passed, 13 deselected in 0.30s",
+     "test_sayisi": 3,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 50.0
+    },
+    "SQ": {
+     "ifade": [
+      7,
+      7
+     ],
+     "dal": [
+      6,
+      6
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      2,
+      17
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P10"
+     ],
+     "kapsanmayan_yollar": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17"
+     ],
+     "pytest": "2 passed, 14 deselected in 0.29s",
+     "test_sayisi": 2,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 11.8
+    }
+   },
+   "pytest": "16 passed in 0.25s"
+  },
+  "path": {
+   "fonksiyonlar": {
+    "MO": {
+     "ifade": [
+      18,
+      18
+     ],
+     "dal": [
+      14,
+      14
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      8,
+      8
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "kapsanmayan_yollar": [],
+     "pytest": "8 passed, 32 deselected in 0.29s",
+     "test_sayisi": 8,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 100.0
+    },
+    "RA": {
+     "ifade": [
+      12,
+      12
+     ],
+     "dal": [
+      8,
+      8
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      9,
+      9
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "kapsanmayan_yollar": [],
+     "pytest": "9 passed, 31 deselected in 0.26s",
+     "test_sayisi": 9,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 100.0
+    },
+    "NO": {
+     "ifade": [
+      14,
+      14
+     ],
+     "dal": [
+      8,
+      8
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      6,
+      6
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "kapsanmayan_yollar": [],
+     "pytest": "6 passed, 34 deselected in 0.25s",
+     "test_sayisi": 6,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 100.0
+    },
+    "SQ": {
+     "ifade": [
+      7,
+      7
+     ],
+     "dal": [
+      6,
+      6
+     ],
+     "eksik_satirlar": [],
+     "eksik_dallar": [],
+     "yol": [
+      17,
+      17
+     ],
+     "kapsanan_yollar": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P10",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17"
+     ],
+     "kapsanmayan_yollar": [],
+     "pytest": "17 passed, 23 deselected in 0.28s",
+     "test_sayisi": 17,
+     "ifade_%": 100.0,
+     "dal_%": 100.0,
+     "yol_%": 100.0
+    }
+   },
+   "pytest": "40 passed in 0.26s"
+  }
+ },
+ "v1": {
+  "statement": {
+   "pytest": "2 passed, 13 deselected in 0.23s",
+   "ifade_%": 100.0,
+   "dal_%": 62.5,
+   "yol_%": 22.2,
+   "yol": [
+    2,
+    9
+   ],
+   "hatayi_bulan": []
+  },
+  "branch": {
+   "pytest": "3 passed, 13 deselected in 0.25s",
+   "ifade_%": 100.0,
+   "dal_%": 100.0,
+   "yol_%": 33.3,
+   "yol": [
+    3,
+    9
+   ],
+   "hatayi_bulan": []
+  },
+  "path": {
+   "pytest": "2 failed, 7 passed, 31 deselected in 0.27s",
+   "ifade_%": 100.0,
+   "dal_%": 100.0,
+   "yol_%": 100.0,
+   "yol": [
+    9,
+    9
+   ],
+   "hatayi_bulan": [
+    "TC-RA-P3",
+    "TC-RA-P5"
+   ]
+  },
+  "motor_etkisi": {
+   "istek": "GET /urun?id=5 (güvenilir kaynak)",
+   "sonuc": "UnboundLocalError: cannot access local variable 'ceza' where it is not associated with a value"
+  }
+ },
+ "izlenebilirlik": [
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25,
+    26
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    24,
+    25,
+    27,
+    28
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S3",
+   "hedef": "P3",
+   "gerceklesen": "P3",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S4",
+   "hedef": "P4",
+   "gerceklesen": "P4",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    33
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S5",
+   "hedef": "P5",
+   "gerceklesen": "P5",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S6",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    37
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S7",
+   "hedef": "P7",
+   "gerceklesen": "P7",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    38,
+    40,
+    41
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "MO",
+   "test": "TC-MO-S8",
+   "hedef": "P8",
+   "gerceklesen": "P8",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    38,
+    40,
+    42
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "RA",
+   "test": "TC-RA-S1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "RA",
+   "test": "TC-RA-S2",
+   "hedef": "P9",
+   "gerceklesen": "P9",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "NO",
+   "test": "TC-NO-S1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    18,
+    19
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "NO",
+   "test": "TC-NO-S2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "NO",
+   "test": "TC-NO-S3",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    28,
+    29,
+    30,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-S1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "statement",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-S2",
+   "hedef": "P10",
+   "gerceklesen": "P10",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25,
+    26
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    24,
+    25,
+    27,
+    28
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B3",
+   "hedef": "P3",
+   "gerceklesen": "P3",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B4",
+   "hedef": "P4",
+   "gerceklesen": "P4",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    33
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B5",
+   "hedef": "P5",
+   "gerceklesen": "P5",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B6",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    37
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B7",
+   "hedef": "P7",
+   "gerceklesen": "P7",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    38,
+    40,
+    41
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "MO",
+   "test": "TC-MO-B8",
+   "hedef": "P8",
+   "gerceklesen": "P8",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    38,
+    40,
+    42
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "RA",
+   "test": "TC-RA-B1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "RA",
+   "test": "TC-RA-B2",
+   "hedef": "P9",
+   "gerceklesen": "P9",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "RA",
+   "test": "TC-RA-B3",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    31,
+    33,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "NO",
+   "test": "TC-NO-B1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    18,
+    19
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "NO",
+   "test": "TC-NO-B2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "NO",
+   "test": "TC-NO-B3",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    28,
+    29,
+    30,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-B1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "branch",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-B2",
+   "hedef": "P10",
+   "gerceklesen": "P10",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25,
+    26
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    24,
+    25,
+    27,
+    28
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P3",
+   "hedef": "P3",
+   "gerceklesen": "P3",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P4",
+   "hedef": "P4",
+   "gerceklesen": "P4",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    33
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P5",
+   "hedef": "P5",
+   "gerceklesen": "P5",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P6",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    37
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P7",
+   "hedef": "P7",
+   "gerceklesen": "P7",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    38,
+    40,
+    41
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "MO",
+   "test": "TC-MO-P8",
+   "hedef": "P8",
+   "gerceklesen": "P8",
+   "satirlar": [
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    38,
+    40,
+    42
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    31,
+    33,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P3",
+   "hedef": "P3",
+   "gerceklesen": "P3",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    31,
+    33,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P4",
+   "hedef": "P4",
+   "gerceklesen": "P4",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    31,
+    32,
+    33,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P5",
+   "hedef": "P5",
+   "gerceklesen": "P5",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P6",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P7",
+   "hedef": "P7",
+   "gerceklesen": "P7",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P8",
+   "hedef": "P8",
+   "gerceklesen": "P8",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "RA",
+   "test": "TC-RA-P9",
+   "hedef": "P9",
+   "gerceklesen": "P9",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "NO",
+   "test": "TC-NO-P1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    18,
+    19
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "NO",
+   "test": "TC-NO-P2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "NO",
+   "test": "TC-NO-P3",
+   "hedef": "P3",
+   "gerceklesen": "P3",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "NO",
+   "test": "TC-NO-P4",
+   "hedef": "P4",
+   "gerceklesen": "P4",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "NO",
+   "test": "TC-NO-P5",
+   "hedef": "P5",
+   "gerceklesen": "P5",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    28,
+    29,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "NO",
+   "test": "TC-NO-P6",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    23,
+    24,
+    26,
+    27,
+    22,
+    28,
+    29,
+    30,
+    31
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P1",
+   "hedef": "P1",
+   "gerceklesen": "P1",
+   "satirlar": [
+    24,
+    25
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P2",
+   "hedef": "P2",
+   "gerceklesen": "P2",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P3",
+   "hedef": "P3",
+   "gerceklesen": "P3",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P4",
+   "hedef": "P4",
+   "gerceklesen": "P4",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P5",
+   "hedef": "P5",
+   "gerceklesen": "P5",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P6",
+   "hedef": "P6",
+   "gerceklesen": "P6",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P7",
+   "hedef": "P7",
+   "gerceklesen": "P7",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P8",
+   "hedef": "P8",
+   "gerceklesen": "P8",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P9",
+   "hedef": "P9",
+   "gerceklesen": "P9",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P10",
+   "hedef": "P10",
+   "gerceklesen": "P10",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P11",
+   "hedef": "P11",
+   "gerceklesen": "P11",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P12",
+   "hedef": "P12",
+   "gerceklesen": "P12",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P13",
+   "hedef": "P13",
+   "gerceklesen": "P13",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P14",
+   "hedef": "P14",
+   "gerceklesen": "P14",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P15",
+   "hedef": "P15",
+   "gerceklesen": "P15",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P16",
+   "hedef": "P16",
+   "gerceklesen": "P16",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    27,
+    30
+   ],
+   "uyum": true
+  },
+  {
+   "takim": "path",
+   "fonksiyon": "SQ",
+   "test": "TC-SQ-P17",
+   "hedef": "P17",
+   "gerceklesen": "P17",
+   "satirlar": [
+    24,
+    26,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    28,
+    29,
+    27,
+    30
+   ],
+   "uyum": true
+  }
+ ],
+ "yol_uzayi": {
+  "girdi_sayisi": 20057,
+  "yol_dagilimi": {
+   "P1": 1,
+   "P2": 17442,
+   "P3": 2559,
+   "P4": 25,
+   "P5": 6,
+   "P6": 24
+  },
+  "ulasilamaz_gozlenen": []
+ },
+ "tum": {
+  "pytest": "122 passed in 1.10s"
+ }
+}

@@ -1,0 +1,6 @@
+# Ölçüm yapılandırması. Hatalı v1 sürümü sistem kodu değildir; genel
+# kapsam raporundan çıkarılır, ayrı deneyde (araclar/coveragerc_v1) ölçülür.
+[run]
+branch = True
+source = kaynak
+omit = kaynak/risk_analizci_v1.py

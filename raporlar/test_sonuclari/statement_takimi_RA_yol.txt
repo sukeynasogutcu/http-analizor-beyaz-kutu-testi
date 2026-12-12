@@ -1,0 +1,13 @@
+$ python -m pytest tests/test_statement.py -k test_risk_analizci --yol-kaydi=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\yol_statement_RA.json
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 15 items / 13 deselected / 2 selected
+
+tests/test_statement.py::test_risk_analizci[TC-RA-S1] PASSED             [ 50%]
+tests/test_statement.py::test_risk_analizci[TC-RA-S2] PASSED             [100%]
+
+====================== 2 passed, 13 deselected in 0.05s =======================

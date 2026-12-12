@@ -1,0 +1,32 @@
+{
+ "MO": {
+  "dugum": 20,
+  "kenar": 26,
+  "karar": 7,
+  "VG": 8
+ },
+ "RA": {
+  "dugum": 12,
+  "kenar": 15,
+  "karar": 4,
+  "VG": 5
+ },
+ "RA_v1": {
+  "dugum": 12,
+  "kenar": 15,
+  "karar": 4,
+  "VG": 5
+ },
+ "NO": {
+  "dugum": 14,
+  "kenar": 17,
+  "karar": 4,
+  "VG": 5
+ },
+ "SQ": {
+  "dugum": 9,
+  "kenar": 11,
+  "karar": 3,
+  "VG": 4
+ }
+}

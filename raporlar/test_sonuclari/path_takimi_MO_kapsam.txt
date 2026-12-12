@@ -1,0 +1,37 @@
+$ python -m pytest tests/test_path.py -k test_guvenlik_motoru --cov=kaynak --cov-branch --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_path_MO.json --cov-report=term-missing
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 40 items / 32 deselected / 8 selected
+
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P1] PASSED                [ 12%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P2] PASSED                [ 25%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P3] PASSED                [ 37%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P4] PASSED                [ 50%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P5] PASSED                [ 62%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P6] PASSED                [ 75%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P7] PASSED                [ 87%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P8] PASSED                [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.0-final-0 _______________
+
+Name                              Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------
+kaynak\__init__.py                    0      0      0      0   100%
+kaynak\dizin_gezinme_tespit.py        9      1      6      1    87%   14
+kaynak\guvenlik_motoru.py            28      0     14      0   100%
+kaynak\istek_dogrulayici.py          15      4     10      4    68%   16, 18, 22, 25
+kaynak\istek_modeli.py               10      0      0      0   100%
+kaynak\istek_normallestirici.py      17      1      8      1    92%   19
+kaynak\komut_tespit.py               10      1      6      1    88%   15
+kaynak\risk_analizci.py              13      2      8      2    81%   25, 34
+kaynak\sql_tespit.py                 10      1      6      1    88%   25
+kaynak\xss_tespit.py                  9      1      6      1    87%   15
+-----------------------------------------------------------------------------
+TOTAL                               121     11     64     11    88%
+Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_path_MO.json
+====================== 8 passed, 32 deselected in 0.29s =======================

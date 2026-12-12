@@ -1,0 +1,19 @@
+$ python -m pytest tests/test_path.py -k test_guvenlik_motoru --yol-kaydi=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\yol_path_MO.json
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 40 items / 32 deselected / 8 selected
+
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P1] PASSED                [ 12%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P2] PASSED                [ 25%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P3] PASSED                [ 37%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P4] PASSED                [ 50%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P5] PASSED                [ 62%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P6] PASSED                [ 75%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P7] PASSED                [ 87%]
+tests/test_path.py::test_guvenlik_motoru[TC-MO-P8] PASSED                [100%]
+
+====================== 8 passed, 32 deselected in 0.06s =======================

@@ -1,0 +1,18 @@
+$ python -m pytest tests/test_branch.py --surum=v1 -k risk_analizci --cov=kaynak --cov-config=araclar/coveragerc_v1 --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_v1_branch.json
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 16 items / 13 deselected / 3 selected
+
+tests/test_branch.py::test_risk_analizci[TC-RA-B1] PASSED                [ 33%]
+tests/test_branch.py::test_risk_analizci[TC-RA-B2] PASSED                [ 66%]
+tests/test_branch.py::test_risk_analizci[TC-RA-B3] PASSED                [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.0-final-0 _______________
+
+Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_v1_branch.json
+====================== 3 passed, 13 deselected in 0.25s =======================

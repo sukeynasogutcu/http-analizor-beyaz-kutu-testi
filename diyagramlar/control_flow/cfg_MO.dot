@@ -1,0 +1,61 @@
+digraph CFG {
+  graph [fontname="DejaVu Sans", fontsize=13, labelloc=t, label="istegi_analiz_et()  -  guvenlik_motoru.py", nodesep=0.35, ranksep=0.32, dpi=200];
+  node [fontname="DejaVu Sans Mono", fontsize=10, margin="0.10,0.04"];
+  edge [fontname="DejaVu Sans", fontsize=10, arrowsize=0.7];
+  "G" [label="Giriş", shape=oval, style=filled, fillcolor="#1f2937", fontcolor=white];
+  "24" [label="24: gecerli, sebep =
+istegi_dogrula(istek)", shape=box, style="rounded,filled", fillcolor="#e0f2fe", color="#0369a1"];
+  "25" [label="25: not gecerli ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "26" [label="26: return BLOCK, sebep", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "27" [label="27: metot izinli
+değil mi ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "28" [label="28: return BLOCK,
+IZINSIZ_METOT", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "29" [label="29: metin, asiri_kodlama =
+istegi_normallestir(...)", shape=box, style="rounded,filled", fillcolor="#e0f2fe", color="#0369a1"];
+  "30" [label="30: SQL tespit ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "31" [label="31: return BLOCK,
+SQL_INJECTION", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "32" [label="32: XSS tespit ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "33" [label="33: return BLOCK, XSS", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "34" [label="34: Path Traversal
+tespit ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "35" [label="35: return BLOCK,
+PATH_TRAVERSAL", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "36" [label="36: Command Inj.
+tespit ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "37" [label="37: return BLOCK,
+COMMAND_INJECTION", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "38" [label="38-39: puan =
+risk_puani_hesapla(...)", shape=box, style="rounded,filled", fillcolor="#e0f2fe", color="#0369a1"];
+  "40" [label="40: puan >= 70 ?", shape=diamond, style=filled, fillcolor="#fde68a", color="#b45309"];
+  "41" [label="41: return REVIEW", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "42" [label="42: return ALLOW", shape=box, style="rounded,filled", fillcolor="#dcfce7", color="#15803d"];
+  "C" [label="Çıkış", shape=oval, style=filled, fillcolor="#1f2937", fontcolor=white];
+  "G" -> "24" [];
+  "24" -> "25" [];
+  "25" -> "26" [label=" T", fontcolor="#15803d"];
+  "25" -> "27" [label=" F", fontcolor="#b91c1c"];
+  "27" -> "28" [label=" T", fontcolor="#15803d"];
+  "27" -> "29" [label=" F", fontcolor="#b91c1c"];
+  "29" -> "30" [];
+  "30" -> "31" [label=" T", fontcolor="#15803d"];
+  "30" -> "32" [label=" F", fontcolor="#b91c1c"];
+  "32" -> "33" [label=" T", fontcolor="#15803d"];
+  "32" -> "34" [label=" F", fontcolor="#b91c1c"];
+  "34" -> "35" [label=" T", fontcolor="#15803d"];
+  "34" -> "36" [label=" F", fontcolor="#b91c1c"];
+  "36" -> "37" [label=" T", fontcolor="#15803d"];
+  "36" -> "38" [label=" F", fontcolor="#b91c1c"];
+  "38" -> "40" [];
+  "40" -> "41" [label=" T", fontcolor="#15803d"];
+  "40" -> "42" [label=" F", fontcolor="#b91c1c"];
+  "26" -> "C" [];
+  "28" -> "C" [];
+  "31" -> "C" [];
+  "33" -> "C" [];
+  "35" -> "C" [];
+  "37" -> "C" [];
+  "41" -> "C" [];
+  "42" -> "C" [];
+}

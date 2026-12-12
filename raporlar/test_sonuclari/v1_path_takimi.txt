@@ -1,0 +1,94 @@
+$ python -m pytest tests/test_path.py --surum=v1 -k risk_analizci --cov=kaynak --cov-config=araclar/coveragerc_v1 --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_v1_path.json
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 40 items / 31 deselected / 9 selected
+
+tests/test_path.py::test_risk_analizci[TC-RA-P1] PASSED                  [ 11%]
+tests/test_path.py::test_risk_analizci[TC-RA-P2] PASSED                  [ 22%]
+tests/test_path.py::test_risk_analizci[TC-RA-P3] FAILED                  [ 33%]
+tests/test_path.py::test_risk_analizci[TC-RA-P4] PASSED                  [ 44%]
+tests/test_path.py::test_risk_analizci[TC-RA-P5] FAILED                  [ 55%]
+tests/test_path.py::test_risk_analizci[TC-RA-P6] PASSED                  [ 66%]
+tests/test_path.py::test_risk_analizci[TC-RA-P7] PASSED                  [ 77%]
+tests/test_path.py::test_risk_analizci[TC-RA-P8] PASSED                  [ 88%]
+tests/test_path.py::test_risk_analizci[TC-RA-P9] PASSED                  [100%]
+
+================================== FAILURES ===================================
+________________________ test_risk_analizci[TC-RA-P3] _________________________
+
+vaka = Vaka(id='TC-RA-P3', girdi=(100, False, True), beklenen=10, hedef='P3', aciklama='kısa / yok / evet')
+risk_fn = <function risk_puani_hesapla at 0x0000026C3F261EE0>
+
+    @pytest.mark.parametrize("vaka", RA_PATH, ids=idler(RA_PATH))
+    def test_risk_analizci(vaka, risk_fn):
+>       dogrula(risk_fn, vaka)
+
+tests\test_path.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\_yardimci.py:13: in dogrula
+    assert fonksiyon(*vaka.girdi) == vaka.beklenen
+           ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+govde_uzunlugu = 100, asiri_kodlama = False, guvenilir_kaynak = True
+
+    def risk_puani_hesapla(govde_uzunlugu, asiri_kodlama, guvenilir_kaynak):
+        if govde_uzunlugu < 0:
+            raise ValueError("Gövde uzunluğu negatif olamaz")
+        puan = 10
+        if govde_uzunlugu > 5000:
+            ceza = (govde_uzunlugu - 5000) // 100
+            puan += ceza
+        if asiri_kodlama:
+            puan += 40
+        if guvenilir_kaynak:
+>           puan -= ceza // 2
+                    ^^^^
+E           UnboundLocalError: cannot access local variable 'ceza' where it is not associated with a value
+
+kaynak\risk_analizci_v1.py:24: UnboundLocalError
+________________________ test_risk_analizci[TC-RA-P5] _________________________
+
+vaka = Vaka(id='TC-RA-P5', girdi=(100, True, True), beklenen=50, hedef='P5', aciklama='kısa / var / evet')
+risk_fn = <function risk_puani_hesapla at 0x0000026C3F261EE0>
+
+    @pytest.mark.parametrize("vaka", RA_PATH, ids=idler(RA_PATH))
+    def test_risk_analizci(vaka, risk_fn):
+>       dogrula(risk_fn, vaka)
+
+tests\test_path.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\_yardimci.py:13: in dogrula
+    assert fonksiyon(*vaka.girdi) == vaka.beklenen
+           ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+govde_uzunlugu = 100, asiri_kodlama = True, guvenilir_kaynak = True
+
+    def risk_puani_hesapla(govde_uzunlugu, asiri_kodlama, guvenilir_kaynak):
+        if govde_uzunlugu < 0:
+            raise ValueError("Gövde uzunluğu negatif olamaz")
+        puan = 10
+        if govde_uzunlugu > 5000:
+            ceza = (govde_uzunlugu - 5000) // 100
+            puan += ceza
+        if asiri_kodlama:
+            puan += 40
+        if guvenilir_kaynak:
+>           puan -= ceza // 2
+                    ^^^^
+E           UnboundLocalError: cannot access local variable 'ceza' where it is not associated with a value
+
+kaynak\risk_analizci_v1.py:24: UnboundLocalError
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.0-final-0 _______________
+
+Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_v1_path.json
+=========================== short test summary info ===========================
+FAILED tests/test_path.py::test_risk_analizci[TC-RA-P3] - UnboundLocalError: ...
+FAILED tests/test_path.py::test_risk_analizci[TC-RA-P5] - UnboundLocalError: ...
+================= 2 failed, 7 passed, 31 deselected in 0.27s ==================

@@ -1,0 +1,13 @@
+$ python -m pytest tests/test_branch.py -k test_sql_tespit --yol-kaydi=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\yol_branch_SQ.json
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 16 items / 14 deselected / 2 selected
+
+tests/test_branch.py::test_sql_tespit[TC-SQ-B1] PASSED                   [ 50%]
+tests/test_branch.py::test_sql_tespit[TC-SQ-B2] PASSED                   [100%]
+
+====================== 2 passed, 14 deselected in 0.05s =======================

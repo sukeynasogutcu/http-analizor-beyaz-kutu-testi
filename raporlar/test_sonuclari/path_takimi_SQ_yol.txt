@@ -1,0 +1,28 @@
+$ python -m pytest tests/test_path.py -k test_sql_tespit --yol-kaydi=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\yol_path_SQ.json
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 40 items / 23 deselected / 17 selected
+
+tests/test_path.py::test_sql_tespit[TC-SQ-P1] PASSED                     [  5%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P2] PASSED                     [ 11%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P3] PASSED                     [ 17%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P4] PASSED                     [ 23%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P5] PASSED                     [ 29%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P6] PASSED                     [ 35%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P7] PASSED                     [ 41%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P8] PASSED                     [ 47%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P9] PASSED                     [ 52%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P10] PASSED                    [ 58%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P11] PASSED                    [ 64%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P12] PASSED                    [ 70%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P13] PASSED                    [ 76%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P14] PASSED                    [ 82%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P15] PASSED                    [ 88%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P16] PASSED                    [ 94%]
+tests/test_path.py::test_sql_tespit[TC-SQ-P17] PASSED                    [100%]
+
+====================== 17 passed, 23 deselected in 0.07s ======================
