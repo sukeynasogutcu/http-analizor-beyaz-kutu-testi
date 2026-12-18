@@ -36,10 +36,12 @@ http_analizor/
 │   ├── test_sinir_degerleri.py     Sınır değer testleri (17 test)
 │   ├── test_diger_moduller.py      Diğer modüllerin birim testleri (34 test)
 │   └── conftest.py                 --surum ve --yol-kaydi seçenekleri
+├── tests_ek/                     Rapor tesliminden sonra eklenen ek motor testleri (3 test)
 ├── yol_izleyici/                 Path Coverage ölçüm aracı (sys.settrace)
 ├── araclar/                      Ölçüm, yol raporu, CFG, grafik ve akış betikleri
 ├── diyagramlar/                  CFG diyagramları (.png ve .dot), sistem akışı
-├── raporlar/                     Ölçüm sonuçları, HTML kapsam raporu, loglar, grafik
+├── raporlar/                     Ölçüm sonuçları, loglar, grafik, HTML kapsam raporu
+│                                 (raporlar/coverage/html/index.html)
 └── main.py                       Örnek isteklerle demo
 ```
 
@@ -56,6 +58,13 @@ pytest
 
 `122 passed` görülürse kurulum tamamdır. Linux/macOS'ta venv'i etkinleştirmek için
 `source .venv/bin/activate` kullanılır.
+
+`requirements.txt` içindeki sürümler, rapordaki ölçümlerin yapıldığı ortama
+sabitlenmiştir (pytest 9.1.1, pytest-cov 7.1.0, coverage.py 7.17.5). Farklı
+sürümler kapsam sonuçlarını değiştirebileceği için bu sürümlerin kurulması önerilir.
+
+> Proje klasörünün adı ya da yeri değiştirilirse `.venv` çalışmaz (Windows'ta
+> "Unable to create process" hatası). Bu durumda `.venv` silinip yeniden kurulur.
 
 CFG ve sistem akışı diyagramları için ayrıca **Graphviz** gerekir:
 
@@ -89,12 +98,16 @@ pytest tests/test_path.py -k risk_analizci --surum=v1
 # Path Coverage ölçümü:
 pytest tests/test_statement.py --yol-kaydi=yol.json
 python araclar/yol_raporu.py yol.json
+
+# Rapor tesliminden sonra eklenen ek testler (rapordaki 122 testten ayrı):
+pytest tests_ek
 ```
 
 ### Tüm ölçümleri ve görselleri yeniden üretme
 
 ```bash
 python araclar/olcum.py             # 3 takım x 4 fonksiyon + v1 deneyi + tarama -> raporlar/ozet.json
+                                    # ve HTML kapsam raporu -> raporlar/coverage/html/index.html
 python araclar/grafik_ciz.py        # coverage karşılaştırma grafiği
 python araclar/cfg_ciz.py           # CFG diyagramları + V(G) (Graphviz gerekir)
 python araclar/akis_ciz.py          # sistem akışı (Graphviz gerekir, cfg_ciz.py'den sonra)
@@ -117,10 +130,28 @@ risk_puani_hesapla'nın Statement takımında %62.5 (5/8), diğerlerinde %100'd�
 - **İzlenebilirlik:** 71 test çalıştırmasının 71'inde hedeflenen yol ile gerçekleşen yol aynı.
 - **Ulaşılamaz yollar:** `istegi_normallestir` 20.057 girdiyle tarandı; X1–X3 yolları hiç oluşmadı.
 - **Tüm testler:** 122 test geçer; 10 modülde Statement ve Branch Coverage %100 (121 ifade, 64 dal).
+  Ek testlerle birlikte (`pytest tests tests_ek`) 125 test geçer.
 
 Path Coverage, coverage.py tarafından ölçülmez. `yol_izleyici/` modülü her çağrının
 satır dizisini kaydeder ve bunu CFG'deki yol kimliğine (P1, P2, ...) eşler. Bir
 fonksiyonun yolları yalnızca o fonksiyonun kendi testleriyle sayılır.
+
+## Ek testler (rapor tesliminden sonra)
+
+Rapordaki 122 testin hiçbiri güvenlik motorundaki iki olası hatayı yakalamıyordu.
+Bunlar için `tests_ek/test_motor_ek.py` dosyasına 3 test eklendi. Rapordaki test
+sayılarını değiştirmemek için ayrı klasörde tutulurlar; `pytest` komutu yalnızca
+`tests/` klasörünü çalıştırır, ek testler `pytest tests_ek` ile çalışır.
+
+| Test | Yakaladığı hata | Neden önceki testler yakalamıyordu |
+|---|---|---|
+| TC-MO-E1 | Motor `guvenilir_kaynak` bilgisini risk analizcisine iletmezse | Tek güvenilir kaynak testi (TC-MO-D3) kısa gövdeli; ceza 0 olduğu için indirim sonucu değiştirmiyor. E1'de uzun gövde + aşırı kodlama var: güvenilir kaynakta puan 60 (ALLOW), değilse 70 (REVIEW). |
+| TC-MO-E2, E3 | Motor metodu büyük harfe çevirmezse (`.upper()` kaldırılırsa) | Motor testlerinin hepsi büyük harfli metot kullanıyor; küçük harf testi (TC-DO-10) yalnızca doğrulayıcı için var. |
+
+Doğrulama: motorda bu iki hata kasıtlı olarak oluşturulduğunda rapordaki 122 testin
+hepsi geçti, ek testler ise hatayı yakaladı (sırasıyla 1 ve 2 test kaldı). Ek testler
+eklendikten sonra `python araclar/olcum.py` ile ölçülen kapsam değerleri rapordaki
+Tablo 12 ile aynıdır.
 
 ## Windows uyumluluğu için yapılan düzeltmeler
 

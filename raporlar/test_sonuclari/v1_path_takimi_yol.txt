@@ -1,8 +1,8 @@
-$ python -m pytest tests/test_path.py --surum=v1 -k risk_analizci --yol-kaydi=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\yol_v1_path.json
+$ python -m pytest tests/test_path.py --surum=v1 -k risk_analizci --yol-kaydi=C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\test_sonuclari\yol_v1_path.json
 
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
-rootdir: C:\Users\sukey\http_analizor2
+platform win32 -- Python 3.13.0, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\sukey\http_analizor_beyaz_kutu_testi\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor_beyaz_kutu_testi
 configfile: pytest.ini
 plugins: cov-7.1.0
 collecting ... collected 40 items / 31 deselected / 9 selected
@@ -21,7 +21,7 @@ tests/test_path.py::test_risk_analizci[TC-RA-P9] PASSED                  [100%]
 ________________________ test_risk_analizci[TC-RA-P3] _________________________
 
 vaka = Vaka(id='TC-RA-P3', girdi=(100, False, True), beklenen=10, hedef='P3', aciklama='kısa / yok / evet')
-risk_fn = <function risk_puani_hesapla at 0x000002225713EC00>
+risk_fn = <function risk_puani_hesapla at 0x000001EBBD72FD80>
 
     @pytest.mark.parametrize("vaka", RA_PATH, ids=idler(RA_PATH))
     def test_risk_analizci(vaka, risk_fn):
@@ -54,7 +54,7 @@ kaynak\risk_analizci_v1.py:24: UnboundLocalError
 ________________________ test_risk_analizci[TC-RA-P5] _________________________
 
 vaka = Vaka(id='TC-RA-P5', girdi=(100, True, True), beklenen=50, hedef='P5', aciklama='kısa / var / evet')
-risk_fn = <function risk_puani_hesapla at 0x000002225713EC00>
+risk_fn = <function risk_puani_hesapla at 0x000001EBBD72FD80>
 
     @pytest.mark.parametrize("vaka", RA_PATH, ids=idler(RA_PATH))
     def test_risk_analizci(vaka, risk_fn):
@@ -87,4 +87,4 @@ kaynak\risk_analizci_v1.py:24: UnboundLocalError
 =========================== short test summary info ===========================
 FAILED tests/test_path.py::test_risk_analizci[TC-RA-P3] - UnboundLocalError: ...
 FAILED tests/test_path.py::test_risk_analizci[TC-RA-P5] - UnboundLocalError: ...
-================= 2 failed, 7 passed, 31 deselected in 0.11s ==================
+================= 2 failed, 7 passed, 31 deselected in 0.07s ==================

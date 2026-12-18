@@ -1,8 +1,8 @@
-$ python -m pytest tests --cov=kaynak --cov-branch --cov-report=html:C:\Users\sukey\http_analizor2\raporlar\coverage\html --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_tum.json --cov-report=term-missing --junitxml=C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\junit_tum_testler.xml
+$ python -m pytest tests --cov=kaynak --cov-branch --cov-report=html:C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\html --cov-report=json:C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\kapsam_tum.json --cov-report=term-missing --junitxml=C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\test_sonuclari\junit_tum_testler.xml
 
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
-rootdir: C:\Users\sukey\http_analizor2
+platform win32 -- Python 3.13.0, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\sukey\http_analizor_beyaz_kutu_testi\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor_beyaz_kutu_testi
 configfile: pytest.ini
 plugins: cov-7.1.0
 collecting ... collected 122 items
@@ -130,7 +130,7 @@ tests/test_statement.py::test_normallestirici[TC-NO-S3] PASSED           [ 98%]
 tests/test_statement.py::test_sql_tespit[TC-SQ-S1] PASSED                [ 99%]
 tests/test_statement.py::test_sql_tespit[TC-SQ-S2] PASSED                [100%]
 
-- generated xml file: C:\Users\sukey\http_analizor2\raporlar\test_sonuclari\junit_tum_testler.xml -
+- generated xml file: C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\test_sonuclari\junit_tum_testler.xml -
 =============================== tests coverage ================================
 _______________ coverage: platform win32, python 3.13.0-final-0 _______________
 
@@ -148,6 +148,6 @@ kaynak\sql_tespit.py                 10      0      6      0   100%
 kaynak\xss_tespit.py                  9      0      6      0   100%
 -----------------------------------------------------------------------------
 TOTAL                               121      0     64      0   100%
-Coverage HTML written to dir C:\Users\sukey\http_analizor2\raporlar\coverage\html
-Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_tum.json
-============================= 122 passed in 1.10s =============================
+Coverage HTML written to dir C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\html
+Coverage JSON written to file C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\kapsam_tum.json
+============================= 122 passed in 0.69s =============================

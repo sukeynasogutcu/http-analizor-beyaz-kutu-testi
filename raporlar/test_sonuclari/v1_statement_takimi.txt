@@ -1,8 +1,8 @@
-$ python -m pytest tests/test_statement.py --surum=v1 -k risk_analizci --cov=kaynak --cov-config=araclar/coveragerc_v1 --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_v1_statement.json
+$ python -m pytest tests/test_statement.py --surum=v1 -k risk_analizci --cov=kaynak --cov-config=araclar/coveragerc_v1 --cov-report=json:C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\kapsam_v1_statement.json
 
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
-rootdir: C:\Users\sukey\http_analizor2
+platform win32 -- Python 3.13.0, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\sukey\http_analizor_beyaz_kutu_testi\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor_beyaz_kutu_testi
 configfile: pytest.ini
 plugins: cov-7.1.0
 collecting ... collected 15 items / 13 deselected / 2 selected
@@ -13,5 +13,5 @@ tests/test_statement.py::test_risk_analizci[TC-RA-S2] PASSED             [100%]
 =============================== tests coverage ================================
 _______________ coverage: platform win32, python 3.13.0-final-0 _______________
 
-Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_v1_statement.json
-====================== 2 passed, 13 deselected in 0.23s =======================
+Coverage JSON written to file C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\kapsam_v1_statement.json
+====================== 2 passed, 13 deselected in 0.14s =======================

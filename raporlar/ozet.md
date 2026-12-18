@@ -19,13 +19,13 @@
 
 | Takım | pytest | Statement | Branch | Path | Hatayı bulan |
 |---|---|---|---|---|---|
-| statement | 2 passed, 13 deselected in 0.23s | 100.0% | 62.5% | 22.2% | - |
-| branch | 3 passed, 13 deselected in 0.25s | 100.0% | 100.0% | 33.3% | - |
-| path | 2 failed, 7 passed, 31 deselected in 0.27s | 100.0% | 100.0% | 100.0% | TC-RA-P3, TC-RA-P5 |
+| statement | 2 passed, 13 deselected in 0.14s | 100.0% | 62.5% | 22.2% | - |
+| branch | 3 passed, 13 deselected in 0.20s | 100.0% | 100.0% | 33.3% | - |
+| path | 2 failed, 7 passed, 31 deselected in 0.22s | 100.0% | 100.0% | 100.0% | TC-RA-P3, TC-RA-P5 |
 
 Motor etkisi: {'istek': 'GET /urun?id=5 (güvenilir kaynak)', 'sonuc': "UnboundLocalError: cannot access local variable 'ceza' where it is not associated with a value"}
 
 Yol uzayı taraması: {'girdi_sayisi': 20057, 'yol_dagilimi': {'P1': 1, 'P2': 17442, 'P3': 2559, 'P4': 25, 'P5': 6, 'P6': 24}, 'ulasilamaz_gozlenen': []}
 
 İzlenebilirlik: 71 kayıt, 0 uyumsuz.
-Tüm testler: 122 passed in 1.10s
+Tüm testler: 122 passed in 0.69s

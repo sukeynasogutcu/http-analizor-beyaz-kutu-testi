@@ -28,7 +28,7 @@
       "P8"
      ],
      "kapsanmayan_yollar": [],
-     "pytest": "8 passed, 7 deselected in 0.33s",
+     "pytest": "8 passed, 7 deselected in 0.26s",
      "test_sayisi": 8,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -75,7 +75,7 @@
       "P7",
       "P8"
      ],
-     "pytest": "2 passed, 13 deselected in 0.29s",
+     "pytest": "2 passed, 13 deselected in 0.18s",
      "test_sayisi": 2,
      "ifade_%": 100.0,
      "dal_%": 62.5,
@@ -106,7 +106,7 @@
       "P4",
       "P5"
      ],
-     "pytest": "3 passed, 12 deselected in 0.29s",
+     "pytest": "3 passed, 12 deselected in 0.19s",
      "test_sayisi": 3,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -148,14 +148,14 @@
       "P16",
       "P17"
      ],
-     "pytest": "2 passed, 13 deselected in 0.27s",
+     "pytest": "2 passed, 13 deselected in 0.17s",
      "test_sayisi": 2,
      "ifade_%": 100.0,
      "dal_%": 100.0,
      "yol_%": 11.8
     }
    },
-   "pytest": "15 passed in 0.22s"
+   "pytest": "15 passed in 0.16s"
   },
   "branch": {
    "fonksiyonlar": {
@@ -185,7 +185,7 @@
       "P8"
      ],
      "kapsanmayan_yollar": [],
-     "pytest": "8 passed, 8 deselected in 0.26s",
+     "pytest": "8 passed, 8 deselected in 0.17s",
      "test_sayisi": 8,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -219,7 +219,7 @@
       "P7",
       "P8"
      ],
-     "pytest": "3 passed, 13 deselected in 0.26s",
+     "pytest": "3 passed, 13 deselected in 0.18s",
      "test_sayisi": 3,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -250,7 +250,7 @@
       "P4",
       "P5"
      ],
-     "pytest": "3 passed, 13 deselected in 0.30s",
+     "pytest": "3 passed, 13 deselected in 0.21s",
      "test_sayisi": 3,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -292,14 +292,14 @@
       "P16",
       "P17"
      ],
-     "pytest": "2 passed, 14 deselected in 0.29s",
+     "pytest": "2 passed, 14 deselected in 0.19s",
      "test_sayisi": 2,
      "ifade_%": 100.0,
      "dal_%": 100.0,
      "yol_%": 11.8
     }
    },
-   "pytest": "16 passed in 0.25s"
+   "pytest": "16 passed in 0.12s"
   },
   "path": {
    "fonksiyonlar": {
@@ -329,7 +329,7 @@
       "P8"
      ],
      "kapsanmayan_yollar": [],
-     "pytest": "8 passed, 32 deselected in 0.29s",
+     "pytest": "8 passed, 32 deselected in 0.14s",
      "test_sayisi": 8,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -362,7 +362,7 @@
       "P9"
      ],
      "kapsanmayan_yollar": [],
-     "pytest": "9 passed, 31 deselected in 0.26s",
+     "pytest": "9 passed, 31 deselected in 0.20s",
      "test_sayisi": 9,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -392,7 +392,7 @@
       "P6"
      ],
      "kapsanmayan_yollar": [],
-     "pytest": "6 passed, 34 deselected in 0.25s",
+     "pytest": "6 passed, 34 deselected in 0.17s",
      "test_sayisi": 6,
      "ifade_%": 100.0,
      "dal_%": 100.0,
@@ -433,19 +433,19 @@
       "P17"
      ],
      "kapsanmayan_yollar": [],
-     "pytest": "17 passed, 23 deselected in 0.28s",
+     "pytest": "17 passed, 23 deselected in 0.19s",
      "test_sayisi": 17,
      "ifade_%": 100.0,
      "dal_%": 100.0,
      "yol_%": 100.0
     }
    },
-   "pytest": "40 passed in 0.26s"
+   "pytest": "40 passed in 0.18s"
   }
  },
  "v1": {
   "statement": {
-   "pytest": "2 passed, 13 deselected in 0.23s",
+   "pytest": "2 passed, 13 deselected in 0.14s",
    "ifade_%": 100.0,
    "dal_%": 62.5,
    "yol_%": 22.2,
@@ -456,7 +456,7 @@
    "hatayi_bulan": []
   },
   "branch": {
-   "pytest": "3 passed, 13 deselected in 0.25s",
+   "pytest": "3 passed, 13 deselected in 0.20s",
    "ifade_%": 100.0,
    "dal_%": 100.0,
    "yol_%": 33.3,
@@ -467,7 +467,7 @@
    "hatayi_bulan": []
   },
   "path": {
-   "pytest": "2 failed, 7 passed, 31 deselected in 0.27s",
+   "pytest": "2 failed, 7 passed, 31 deselected in 0.22s",
    "ifade_%": 100.0,
    "dal_%": 100.0,
    "yol_%": 100.0,
@@ -1924,6 +1924,6 @@
   "ulasilamaz_gozlenen": []
  },
  "tum": {
-  "pytest": "122 passed in 1.10s"
+  "pytest": "122 passed in 0.69s"
  }
 }

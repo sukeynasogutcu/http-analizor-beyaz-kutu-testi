@@ -1,4 +1,10 @@
-pytest>=8.0
-pytest-cov>=5.0
-matplotlib>=3.8
-Pillow>=10.0
+# Sürümler, rapordaki ölçümlerin yapıldığı ortama sabitlenmiştir
+# (pytest 9.1.1, pytest-cov 7.1.0, coverage.py 7.17.5).
+pytest==9.1.1
+pytest-cov==7.1.0
+coverage==7.17.5
+pluggy==1.6.0
+# Yalnızca grafik ve diyagram üretimi için:
+matplotlib==3.11.2
+Pillow==13.0.0
+# CFG diyagramları için ayrıca Graphviz (dot) kurulmalıdır.

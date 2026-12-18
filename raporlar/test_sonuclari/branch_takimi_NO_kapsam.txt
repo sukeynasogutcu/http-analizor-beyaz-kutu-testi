@@ -1,8 +1,8 @@
-$ python -m pytest tests/test_branch.py -k test_normallestirici --cov=kaynak --cov-branch --cov-report=json:C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_branch_NO.json --cov-report=term-missing
+$ python -m pytest tests/test_branch.py -k test_normallestirici --cov=kaynak --cov-branch --cov-report=json:C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\kapsam_branch_NO.json --cov-report=term-missing
 
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\sukey\http_analizor2\.venv\Scripts\python.exe
-rootdir: C:\Users\sukey\http_analizor2
+platform win32 -- Python 3.13.0, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\sukey\http_analizor_beyaz_kutu_testi\.venv\Scripts\python.exe
+rootdir: C:\Users\sukey\http_analizor_beyaz_kutu_testi
 configfile: pytest.ini
 plugins: cov-7.1.0
 collecting ... collected 16 items / 13 deselected / 3 selected
@@ -28,5 +28,5 @@ kaynak\sql_tespit.py                 10      7      6      0    19%   24-30
 kaynak\xss_tespit.py                  9      6      6      0    20%   14-19
 -----------------------------------------------------------------------------
 TOTAL                               121     68     64      0    33%
-Coverage JSON written to file C:\Users\sukey\http_analizor2\raporlar\coverage\kapsam_branch_NO.json
-====================== 3 passed, 13 deselected in 0.30s =======================
+Coverage JSON written to file C:\Users\sukey\http_analizor_beyaz_kutu_testi\raporlar\coverage\kapsam_branch_NO.json
+====================== 3 passed, 13 deselected in 0.21s =======================
